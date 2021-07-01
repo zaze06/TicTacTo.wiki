@@ -1,0 +1,1 @@
+List of Bugs and if thay ar fixt
