@@ -21,4 +21,4 @@ then java isent installed or the path is not set but siens you read to this part
 7. if you get an installation program run it and get thru the steps
 8 Now you have java 8
 #  class version error?
-if you get an error that says something about class version then you ether have a to old or to now java version so follow the steps in the https://github.com/zaze06/TicTacTo/wiki/_new#java-isent-installed to get java 8 instaled
+if you get an error that says something about class version then you ether have a to old or to now java version so follow the steps in the [Java isent installed](https://github.com/zaze06/TicTacTo/wiki/My-game-isent-starting#java-isent-installed) to get java 8 instaled
